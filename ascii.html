@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASCII Encoder</title>
+<link rel="stylesheet" href="ascii.css">
+</head>
+<body>
+<div class="phone">
+  <p class="eyebrow">T9 Encoder</p>
+
+  <div class="screen">
+    <div class="screen-message" id="message">&nbsp;</div>
+    <div class="screen-sub" id="pendingHint">Press a key to begin</div>
+  </div>
+
+  <div class="output">
+    <p class="output-label">ASCII breakdown</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Char</th><th>Dec</th><th>Hex</th><th>Binary</th></tr></thead>
+        <tbody id="asciiBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="pad">
+    <button class="key" data-key="1"><span class="num">1</span><span class="letters">. , ! ?</span></button>
+    <button class="key" data-key="2"><span class="num">2</span><span class="letters">A B C</span></button>
+    <button class="key" data-key="3"><span class="num">3</span><span class="letters">D E F</span></button>
+
+    <button class="key" data-key="4"><span class="num">4</span><span class="letters">G H I</span></button>
+    <button class="key" data-key="5"><span class="num">5</span><span class="letters">J K L</span></button>
+    <button class="key" data-key="6"><span class="num">6</span><span class="letters">M N O</span></button>
+
+    <button class="key" data-key="7"><span class="num">7</span><span class="letters">P Q R S</span></button>
+    <button class="key" data-key="8"><span class="num">8</span><span class="letters">T U V</span></button>
+    <button class="key" data-key="9"><span class="num">9</span><span class="letters">W X Y Z</span></button>
+
+    <button class="key func" id="shiftKey"><span class="num">&#8593;</span><span class="letters">shift</span></button>
+    <button class="key" data-key="0"><span class="num">0</span><span class="letters">space</span></button>
+    <button class="key func" id="backspaceKey"><span class="num">&#9003;</span><span class="letters">delete</span></button>
+  </div>
+
+  <button class="clear-btn" id="clearBtn" type="button">Clear message</button>
+
+  <hr class="divider">
+  <p class="note">Tap a key repeatedly to cycle its letters, T9-style — pause briefly to lock it in. Runs entirely in your browser.</p>
+</div>
+
+<script src="ascii.js"></script>
+</body>
+</html>
